@@ -1,10 +1,10 @@
 # openbsd korn shell config
+export EDITOR=vim
+
 set -o emacs 
-set -o csh-history
 set -o ignoreeof
 set -o noclobber # while overwriting use: echo "content" >| file.txt
-
-export EDITOR=vim
+set -o csh-history
 
 # cursors
 BLOCK_C=$(printf '\033[2 q')
