@@ -8,7 +8,6 @@
   - oksh
   - vim 
   - lf 
-  - tmux 
   - hyprland and waybar
  
 # Hyprland with waybar
