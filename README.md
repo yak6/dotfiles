@@ -7,4 +7,5 @@
 - Configuration files for:
   - oksh
   - vim 
-  - lf 
+  - lf
+  - Xorg
