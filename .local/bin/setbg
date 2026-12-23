@@ -1,0 +1,10 @@
+#!/bin/sh
+# This script changes wallpaper in X11.
+# You need 'feh' for it to work.
+
+if [ ! -f "$1" ]; then
+    printf "wallpaper %s doesn't exist\n" "$1" >&2
+    exit 1
+fi
+
+feh --bg-fill "$1"
