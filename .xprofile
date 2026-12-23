@@ -13,3 +13,4 @@ xset b off # beeping off
 
 # other
 #xrdb -merge ~/.Xresources # load Xresources
+#setbg $HOME/wallpapers/3.png # set wallpaper
