@@ -1,0 +1,15 @@
+# environment variables 
+export BROWSER="firefox"
+export ENV="$HOME/.kshrc"
+
+# screen 
+xset s off
+xset dpms 0 0 1800
+
+# keyboard
+setxkbmap pl # polish keymap
+xset r rate 300 50 # keyrate
+xset b off # beeping off
+
+# other
+xrdb -merge ~/.Xresources # load Xresources
