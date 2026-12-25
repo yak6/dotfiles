@@ -1,4 +1,4 @@
-# yak6's dotfiles
+# My dotfiles
 
 <h4>
   In this repository you can find my config files. 
