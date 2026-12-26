@@ -20,10 +20,6 @@ HISTSIZE=100000
 HISTCONTROL=ignoredups
 
 # aliases
-alias ls='ls --color' 
-alias ip='ip --color'
-alias grep='grep --color'
-
 alias l='ls -CF'
 alias ll='ls -tlh'
 alias la='ls -A'
@@ -34,8 +30,6 @@ alias rm='rm -Iv'
 alias mkdir='mkdir -pv'
 
 alias reload='. $HOME/.kshrc'
-
-export PATH="$PATH:$(go env GOPATH)/bin"
 
 # aliases for x11
 alias xcp="xclip -selection clipboard" # copy to clipboard shortcut 
